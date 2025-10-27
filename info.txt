@@ -1,0 +1,10 @@
+版本：google/gemma-2-2b 下载链接：modelscope download --model google/gemma-2-2b --local_dir ./
+版本：LLM-Research/Meta-Llama-3-8B 下载链接：modelscope download --model LLM-Research/Meta-Llama-3-8B --local_dir ./
+版本：Qwen/Qwen3-0.6B 下载链接：modelscope download --model Qwen/Qwen3-0.6B --local_dir ./
+版本：Qwen/Qwen3-1.7B 下载链接：modelscope download --model Qwen/Qwen3-1.7B --local_dir ./
+版本：Qwen/Qwen3-4B 下载链接：modelscope download --model Qwen/Qwen3-4B --local_dir ./
+版本：Qwen/Qwen3-32B 下载链接：modelscope download --model Qwen/Qwen3-32B --local_dir ./
+版本：google/gemma-2-27b 下载链接：modelscope download --model google/gemma-2-27b --local_dir ./
+版本：Qwen/Qwen2.5-72B-Instruct 下载链接：modelscope download --model Qwen/Qwen2.5-72B-Instruct --local_dir ./
+版本：internlm3-8b-instruct 下载链接：modelscope download --model Shanghai_AI_Laboratory/internlm3-8b-instruct --local_dir ./
+版本：Qwen2.5-72B-Instruct 下载链接：modelscope download --model Qwen/Qwen2.5-72B-Instruct --local_dir ./

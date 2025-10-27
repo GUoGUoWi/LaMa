@@ -1,0 +1,252 @@
+[
+    {
+        "qestion": "A famous film director thought of an interesting story and he made a film in Hindi, Tamil and Telugu. He release the movie at the same time in all the three languages. The movie had Dhanush, Kamalhasan, Sruthi Hasan and Akdhsay Bachchan in lead role. The collections made was interesting to study. Collections in Hindi to Tamil and Tamil to Telugu was in the ratio 5: 4. If the collection made in language Tamil alone was Rs. 19753080, what was the total collection made.\nAnswer Choices: (A) Rs.60246894 (B) Rs.26024689 (C) Rs.22602468 (D) Rs.22602469 (E) none of these.",
+        "answer": "Let's think about the multi-choice question step by step.\nmaking them in equal proportion of Hindi:Tamil:Telugu=25:20:16\nand given 20x=19753080 so, x=987654\nso, total collection is 61*x=60246894\nThe answer is A",
+        "id": 1
+    },
+    {
+        "qestion": "A total of 40 men and 25 women were at a party, and the average (arithmetic mean) age of all of the adults at the party was exactly 35 years. If the average age of the men was exactly 38 years, which of the following was closest to the average age, in years, of the women?\nAnswer Choices: (A)  31 (B)  30.2 (C)  32 (D)  32.5 (E)  33",
+        "answer": "Let's solve the multi-choice question step by step.\nLet Aw = average age of women\nAverage = (Number of men X average age of men + Number of women X average age of women)/total number of people\n35 * 65 = 40 * 38 + 25 * Aw\n=>2275 = 1520 + 25 Aw\n=> 25 Aw = 755\n=>Aw = 30.2\nThe answer is B",
+        "id": 2
+    },
+    {
+        "qestion": "Due to construction, the speed limit along an 9-mile section of highway is reduced from 55 miles per hour to 35 miles per hour. Approximately how many minutes more will it take to travel along this section of highway at the new speed limit than it would have taken at the old speed limit ?\nAnswer Choices: (A)  5.61 (B)  8 (C)  10 (D)  15 (E)  24",
+        "answer": "Let's solve the multi-choice question step by step.\nOld time in minutes to cross 9 miles stretch = 9*60/55 = 9*12/11 = 9.81\nNew time in minutes to cross 9 miles stretch = 9*60/35 = 9*12/7 = 15.42\nTime difference = 5.61\nThe answer is A",
+        "id": 3
+    },
+    {
+        "qestion": "In how many different ways can the letters of the word 'RETAIL' be arranged such that the vowels must occupy only the odd positions?\nAnswer Choices: (A) None of these (B) 64 (C) 120 (D) 360 (E) 36",
+        "answer": "Let's reason about the multi-choice question.\nOEOEOE\n3 vowels EAI can be arranged on odd places in 3!=6 ways. Similarly 3 consonants can be arranged on even places in 3!=6 ways.\nTotal = 6*6 = 36.\nThe answer is E.",
+        "id": 4
+    },
+    {
+        "qestion": "A wheel that has 4 cogs is meshed with a larger wheel of 14 cogs. When the smaller wheel has made 21 revolutions, then the number of revolutions mad by the larger wheel is:\nAnswer Choices: (A) 49 (B) 4 (C) 12 (D) 6 (E) 27",
+        "answer": "Let's reason about the multi-choice question.\nLet the required number of revolutions made by larger wheel be x.\nThen, More cogs, Less revolutions (Indirect Proportion)\n14 : 4 :: 21 : x 14 * x = 4 x 21\nx =\t(4 x 21)/14\nx = 6.\nThe answer is D.",
+        "id": 5
+    },
+    {
+        "qestion": "The area of square ABCD above is 32. The shaded region is the intersection of the square and a circular region centered at C. What is the area of the shaded region?\nAnswer Choices: (A) 18\u22129/4\u2217\u03c0 (B) 18\u22129/2\u2217\u03c0 (C) 9+9/4\u2217\u03c0 (D) 32-8\u2217\u03c0 (E) 9/2\u22129/4\u2217\u03c0",
+        "answer": "Let's think about the multi-choice question step by step.\n=Square - Quarter circle\n=32- pi*32/4\n=32- pi*8\nThe answer is D",
+        "id": 6
+    },
+    {
+        "qestion": "A person is traveling at 100 km/hr and reached his destiny in 5 then find the distance?\nAnswer Choices: (A) 250km (B) 300km (C) 500km (D) 450km (E) 350km",
+        "answer": "Let's reason about the multi-choice question.\nT = 5hr\nS = 100km/hr\nD= T*S = 100*5 = 500KM\nThe answer is C",
+        "id": 7
+    },
+    {
+        "qestion": "A bag contains 4 red and 3 green balls. Another bag contains 4 red and 6 green balls. If one ball is drawn from each bag. Find the probability that one ball is red and one is green.\nAnswer Choices: (A) 19/20 (B) 17/20 (C) 3/5 (D) 8/10 (E) 9/40",
+        "answer": "Let's solve the multi-choice question step by step.\nLet A be the event that ball selected from the first bag is red and ball selected from second bag is green.\nLet B be the event that ball selected from the first bag is green and ball selected from second bag is red.\nPA = (4/7) x (3/5) =12/35.\nPB = (3/7) x (2/5) = 6/35.\nHence, the required probability is PA + PB which is nothing but 3/5.\nThe answer is C",
+        "id": 8
+    },
+    {
+        "qestion": "n is a whole number which when divided by 4 gives 3 as remainder. What will be the remainder when 2n is divided by 4 ?\nAnswer Choices: (A) 1 (B) 3 (C) 5 (D) 2 (E) 0",
+        "answer": "Let's think about the multi-choice question step by step.\nLet n = 4q + 3. Then 2n = 8q + 6 = 4(2q + 1 ) + 2.\nThus, when 2n is divided by 4, the remainder is 2.\nThe answer is D",
+        "id": 9
+    },
+    {
+        "qestion": "If A takes x days to do a work then B takes 2x days to do the same work then with in how many day's A will alone complete this work ?\nAnswer Choices: (A) 27 (B) 23 (C) 24 (D) 25 (E) 26",
+        "answer": "Let's think about the multi-choice question step by step.\n1/x+1/2x = 1/18 = > 3/2x = 1/18 = > x = 27 days. Hence, A alone can finish the work in 27 days.\nThe answer is A",
+        "id": 10
+    },
+    {
+        "qestion": "How many bricks each measuring 20cm x 13.25cm x 8cm, will be needed to build a wall 7m x 8m x 15.5m\nAnswer Choices: (A) 5600 (B) 4600 (C) 4094 (D) 7200 (E) None of these",
+        "answer": "Let's reason about the multi-choice question.\nno. of bricks= volume of the wall/volume of 1 brick = (700 x 800 x 15.5) / (20 x 13.25 x 8) = 4094\nThe answer is C",
+        "id": 11
+    },
+    {
+        "qestion": "If 2 cards are selected (with replacement) at random from the deck of 52 cards then what is the probability that one of the selected cards will be a red king and the other card will be a black jack? A deck of cards has a total of 52 cards, consisting of 4 suits: spades (black), hearts (red), diamonds (red), and clubs (black). In each suit, there are 13 cards including 1 king, 1 queen, and 1 jack.\nAnswer Choices: (A) 1/32 (B) 1/64 (C) 1/128 (D) 1/169 (E) 1/338",
+        "answer": "Let's solve the multi-choice question step by step.\nP(1 red king and 1 black jack) = 2(2/52*2/52) = 2(1/676) = 1/338\nThe answer is E.",
+        "id": 12
+    },
+    {
+        "qestion": "A man has some hens and cows. If the number of heads be 48 and the number of feet equals 136, then the number of hens will be\nAnswer Choices: (A) 22 (B) 24 (C) 26 (D) 20 (E) 28",
+        "answer": "Let's think about the multi-choice question.\nLet number of hens = h and number of cows = c\nnumber of heads = 48\n=> h + c = 48 ---(Equation 1)\nnumber of feet = 136\n=> 2h + 4c = 136\n=> h + 2c = 68 ---(Equation 2)\n(Equation 2) - (Equation 1) gives\n2c - c = 68 - 48\n=> c = 20\nSubstituting the value of c in Equation 1, we get\nh + 20 = 48\n=> h = 48 - 20 = 28\ni.e., number of hens = 28\nThe answer is E",
+        "id": 13
+    },
+    {
+        "qestion": "in a certain flower shop, which stocks four types of flowers, there are 1/3 as many violets as carnations, and 1/3 as many tulips as violets. If there are equal numbers of roses and tulips, what percent of the flowers in the shop are carnations?\nAnswer Choices: (A) 63 (B) 64.28 (C) 65 (D) 66 (E) 68",
+        "answer": "Let's think about the multi-choice question.\nGiven :-\nViolets - C/3\nCarnations - C\nTulip - C/9\nRose - C/9\nTotal flowers in terms of C = C/3+C+C/9+C/9 = 14C/9\nPercentage of Carnations = C/14C/9 *100 =64.28%\nThe answer is B",
+        "id": 14
+    },
+    {
+        "qestion": "What is the smallest integer k for which 64^k > 4^16?\nAnswer Choices: (A) 4 (B) 5 (C) 6 (D) 7 (E) 8",
+        "answer": "Let's solve the multi-choice question step by step.\n64^k > 4^16\n4^(3k) > 4^16\n3k > 16\nk = 6\nThe answer is C.",
+        "id": 15
+    },
+    {
+        "qestion": "Raju age after 35 years will be 5 times his age 5 years back, What is the present age of Raju\nAnswer Choices: (A) 28 (B) 17 (C) 15 (D) 77 (E) 66",
+        "answer": "Let's think about the multi-choice question.\nClearly,\nx+35 = 5(x-5)\n<=> 4x = 60 => x = 15\nThe answer is C",
+        "id": 16
+    },
+    {
+        "qestion": "The percentage profit earned by selling an article for Rs. 1920 is equal to the percentage loss incurred by selling the same article for Rs. 1280. At what price should the article be sold to make 25% profit?\nAnswer Choices: (A) Rs. 2000 (B) Rs. 2200 (C) Rs. 2400 (D) Data inadequate (E) Cannot be determined",
+        "answer": "Let's think about the multi-choice question.\nLet the C.P. of the article be Rs. x\nGiven that % profit earned by selling article at Rs. 1920 = % loss incurred by selling article at Rs. 1280\n(1920\u2212x/x)\u2217100 = (x\u22121280/x)\u2217100\n=> 1920 - x = x - 1280\n=> 2x = 3200\n=> x = 1600\nS.P. for 25% profit = Rs. 1600 + 25% of Rs. 1600 = Rs. 1600*(125/100) = Rs. 2000\nThe answer is A",
+        "id": 17
+    },
+    {
+        "qestion": "A 3% stock produces 10%. The market value of the stock is:\nAnswer Choices: (A) Rs. 15 (B) Rs. 25 (C) Rs. 20 (D) Rs. 30 (E) Rs. 40",
+        "answer": "Let's solve the multi-choice question step by step.\nLet the face value of the product is Rs.100\nIt stock Rs.3\nMarket value of the stock=(3/10)*100=Rs.30\nThe answer is D",
+        "id": 18
+    },
+    {
+        "qestion": "In a party attended by 12 persons, each clinch their glass with every other. How many glass clinches?\nAnswer Choices: (A) 51 (B) 52 (C) 53 (D) 66 (E) 55",
+        "answer": "Let's think about the multi-choice question.\nTotal no. of person = 12\nTotal no. of glass clinches = n(n-1)/2\n=12*11/2\n= 66\nThe answer is D",
+        "id": 19
+    },
+    {
+        "qestion": "Two trains travelling in the same direction at 72 and 36 kmph completely pass off another in 1 minute. If the length of the first train is 250 m, what is the length of the second train?\nAnswer Choices: (A) 228 (B) 350 (C) 175 (D) 99 (E) 171",
+        "answer": "Let's think about the multi-choice question step by step.\nRS = 72 \u00e2\u20ac\u201c 36 = 36 * 5/18 = 10 mps\nT = 60 sec\nD = 10 * 60 = 600 m\n250\n--------\n350 m\nThe answer is B",
+        "id": 20
+    },
+    {
+        "qestion": "When 1/10 percent of 5,000 is subtracted from 1/10 of 5,000, the difference is\nAnswer Choices: (A) 0 (B) 50 (C) 450 (D) 495 (E) 500",
+        "answer": "Let's reason about the multi-choice question.\n1/10 of 5,000 is 500;\n1/10 percent of 5,000 is 100 times smaller than the above, so it's 5;\nThus the difference is 500-5=495.\nThe answer is D.",
+        "id": 21
+    },
+    {
+        "qestion": "one out of ten employees are capable of doing a certain task. 40 percent of the five employees, including the one who are capable, are assigned to a project involving this task. what percentage of employees assigned to the project are not capable?\nAnswer Choices: (A) 43.33% (B) 75% (C) 13.33% (D) 38.33% (E) 23.33%",
+        "answer": "Let's reason about the multi-choice question.\nGiven 40% of 10 employees including 1 who are capable of doing task.\n40% of 10 employeees\n= 40/100 * 10\n= 4 employees\n===> 1 employees who are capable of doing the task and three employee who is not capable.\npercentage of employees assigned who are not capable\n= 3/4 * 100\n=75%\nThe answer is B",
+        "id": 22
+    },
+    {
+        "qestion": "Two pipes can fill a tank in 20 and 24 minutes respectively and a waste pipe can empty 2 gallons per minute. All the three pipes working together can fill the tank in 15 minutes. The capacity of the tank is?\nAnswer Choices: (A) 60 gallons (B) 100 gallons (C) 120 gallons (D) 80 gallons (E) 130 gallons",
+        "answer": "Let's think about the multi-choice question step by step.\nWork done by the waste pipe in 1 minute = 1/15 - (1/20 + 1/24) = - 1/40\nVolume of 1/40 part = 2 gallons\\\nVolume of whole = 2 * 40 =80 gallons.\nThe answer is D",
+        "id": 23
+    },
+    {
+        "qestion": "A man is 34 years older than his son. In two years, his age will be twice the age of his son. The present age of the son is?\nAnswer Choices: (A) 16 (B) 19 (C) 15 (D) 32 (E) 40",
+        "answer": "Let's think about the multi-choice question.\nLet the son's present age be x years.\nThen, man's present age = (x + 24) years.\n(x + 34) + 2 = 2(x + 2)\nx + 36 = 2x + 4\n=> x =32 .\nThe answer is D",
+        "id": 24
+    },
+    {
+        "qestion": "Marla starts running around a circular track at the same time Nick starts walking around the same circular track. Marla completes 28 laps around the track per hour and Nick completes 13 laps around the track per hour. How many minutes after Marla and Nick begin moving will Marla have completed 4 more laps around the track than Nick?\nAnswer Choices: (A) 5 (B) 8 (C) 12 (D) 16 (E) 20",
+        "answer": "Let's think about the multi-choice question.\nMaria's rate - 28 laps per hour --> 28/60 laps/min\nNick's rate - 13 laps per hour --> 13/60 laps/min\nlets set equations:\n28/60*t=4 (since Maria had to run 4 laps before Nick would start)\n13/60*t=0 (Hick has just started and hasn't run any lap yet)\n(28/60-13/60)*t=4-0 (since Nick was chasing Maria)\nt=16 min needed Maria to run 4 laps\nThe answer is D",
+        "id": 25
+    },
+    {
+        "qestion": "Marge has 3 pumps for filling her swimming pool. When all 3 pumps work at their maximum rates, the swimming pool is filled in 56 minutes. Pump 1's maximum rate is twice the maximum rate of pump 2 and four times the maximum rate of pump 3. How long would it take Marge to fill the pool if she used only pump 1 at its maximum rate ?\nAnswer Choices: (A) 2hrs, 48mins (B) 6hrs, 32mins (C) 1hrs, 38mins (D) 13hrs, 4mins (E) 14hrs, 24mins",
+        "answer": "Let's solve the multi-choice question step by step.\nThe rate of pump 1 = 4x job/minute.\nThe rate of pump 2 = 2x job/minute.\nThe rate of pump 3 = x job/minute.\nGiven that x+2x+4x=1/56 --> x=1/392 --> (time) = (reciprocal of rate) = 392 minutes x/4= 1 hours and 38 minutes.\nThe answer is C",
+        "id": 26
+    },
+    {
+        "qestion": "The difference between two numbers is 1356. When the larger number is divided by the smaller one, the quotient is 6 and the remainder is 15. The smaller number is\nAnswer Choices: (A) 240 (B) 270 (C) 295 (D) 360 (E) 340",
+        "answer": "Let's reason about the multi-choice question.\nLet the smaller number be x. Then larger number = (x + 1365).\nx + 1365 = 6x + 15\n5x = 1350\nx = 270\nSmaller number = 270\nThe answer is B",
+        "id": 27
+    },
+    {
+        "qestion": "The average age of students of a class is 15.8 years. The average age of boys in the class is 16.4 years and that of the girls is 15.2 years, The ratio of the number of boys to the number of girls in the class is\nAnswer Choices: (A) 7 : 3 (B) 2 : 3 (C) 9 : 3 (D) 6 : 3 (E) 1 : 1",
+        "answer": "Let's think about the multi-choice question.\nLet the ratio be k : 1. Then,\nk * 16.4 + 1 * 15.2 = (k + 1) * 15.8\n<=> (16.4 - 15.8) k = (15.8 - 15.2) <=> k = 0.6/0.6 = 1/1.\nRequired ratio = 1/1 : 1 = 1 : 1.\nThe answer is E",
+        "id": 28
+    },
+    {
+        "qestion": "We run a business that rents out canoes and kayaks. A canoe rental costs $9 per day, and a kayak rental costs $12 dollars per day. One day, our business rents out 4 canoes for every 3 kayaks and receives a total of $432 in revenue. How many more canoes than kayaks were rented out?\nAnswer Choices: (A) 10 (B) 9 (C) 8 (D) 7 (E) 6",
+        "answer": "Let's think about the multi-choice question step by step.\nLet x be the number of canoes.\nThen 3x/4 is the number of kayaks.\n9x+(3x/4)*12=432\n9x+9x=432\n18x=432\nx=24 (canoes)\n3x/4=18 (kayaks)\nThere were 24-18 = 6 more canoes rented out.\nThe answer is E.",
+        "id": 29
+    },
+    {
+        "qestion": "If a card is drawn from a well shuffled pack of cards, the probability of drawing a spade or a king is\nAnswer Choices: (A) 4/17 (B) 4/16 (C) 4/15 (D) 4/13 (E) 4/12",
+        "answer": "Let's think about the multi-choice question step by step.\nP(S\u1d1cK) = P(S) + P(K) - P(S\u2229K), where S denotes spade and K denotes king.\nP(S\u1d1cK) = 13/52 + 4/52 - 1/52\n= 4/13\nThe answer is D",
+        "id": 30
+    },
+    {
+        "qestion": "What is the minimum number of people to join into this group so that when they are grouped into 5, none will remain ungrouped ? Without newcomers when they are grouped into 6, 4 of them remain ungrouped and when they are grouped into 9, 7 of then reamin ungrouped.\nAnswer Choices: (A) 2 (B) 4 (C) 6 (D) 8 (E) 10",
+        "answer": "Let's think about the multi-choice question.\nP = 6a+4 = 9b+7\n6a= 9b+3 --> min (a,b) = (2,1) so that number of people in this group is\nP= 6*2+4 = 16\n5k = 16 + x so that none will be ungrouped --> min( k) = 4 then\n5*4 = 20 16 + x\nX= 4 newcomers should join to this group\nThe answer is B",
+        "id": 31
+    },
+    {
+        "qestion": "If the cost price of 60 articles is equal to the selling price of 40 articles, then what is the percent profit?\nAnswer Choices: (A) 30% (B) 40% (C) 50% (D) 60% (E) 70%",
+        "answer": "Let's reason about the multi-choice question.\nLet x be the cost price of one article.\nLet y be the selling price of one article.\n40y = 60x\ny = 1.5x\nThe answer is C.",
+        "id": 32
+    },
+    {
+        "qestion": "A coin is tossed 7 times. Find the probability of getting more heads than tails in all 7 tosses?\nAnswer Choices: (A) 1/2 (B) 63/128 (C) 4/7 (D) 61/256 (E) 63/64",
+        "answer": "Let's think about the multi-choice question step by step.\nAssuming the coin is fair - P(H)=P(T)=1/2\nWe can do as proposed by the explanation in your initial post:\nTotal outcomes: 2^7\nFavorable outcomes:\n4 heads --> combination of HHHHTTT --> 7!/(4!*3!)=35 (# of permutation of 7 letters out of which 4 H's and 3 T's are identical);\n5 heads --> combination of HHHHHTT --> 7!/(5!*2!)=21;\n6 heads --> combination of HHHHHHT --> 7!/(6!*1!)=7;\n7 heads --> combination of HHHHHHH --> 1;\nP(H>T)=Favorable outcomes/Total outcomes=(35+21+7+1)/2^7=1/2.\nThe answer is A",
+        "id": 33
+    },
+    {
+        "qestion": "In a class of students, the ratio of girls to boys is 1:2. If 2 more girls joined the class, the ratio would be 2:3. How many students are in the class?\nAnswer Choices: (A) 18 (B) 20 (C) 22 (D) 24 (E) 26",
+        "answer": "Let's think about the multi-choice question.\nLet x be the number of students in the class.\n(1/3)*x=(2/5)(x+2)-2\n5x=6x+12-30\nx=18\nThe answer is A.",
+        "id": 34
+    },
+    {
+        "qestion": "On a certain date, Pat invested $10,000 at x percent annual interest, compounded annually. If the total value of the investment plus interest at the end of 12 years will be $40,000, in how many years, the total value of the investment plus interest will increase to $120,000?\nAnswer Choices: (A) 15 (B) 21 (C) 18 (D) 20 (E) 24",
+        "answer": "Let's think about the multi-choice question.\nif i were to choose during the test, would go for 18 or 20. probably 18 cuz it wont take too long to get the value doubled....\nI found a method: Rule of 72.\nGiven an x% return, it takes 10,000 to quadralope 12 years.\nSo according to the rule: 72/x is the no of years 10,000.00 took to double 20,000.00.\nAgain, 20,000.00 took to double 40,000.00 same (72/x) no of years.\n72/x+ 72/x = 12\nx = 12% (though rate here is not very much required).\nAgain, 40,000.00 takes the same (72/x) no of years to double 120,000.00.\n72/x = 6 years.\nSo altogather:\n10,000 - 20,000 = 6 years\n20,000 - 40,000 = 6 years\n40,000 - 80,000 = 6 years\n80,000 - 120,000 = 3 years\ntotal 21 years.\nThe answer is B",
+        "id": 35
+    },
+    {
+        "qestion": "In the exam the average was found to be p mark. After deducting typographical error the average marks of 90 student reduced from 75 to 60 . Due to this the average came down by 15 marks. What was the number of students who took the exam?\nAnswer Choices: (A) 90 (B) 100 (C) 110 (D) 130 (E) 160",
+        "answer": "Let's solve the multi-choice question step by step.\nNumber of student = (75-60) * 90/15 = 90\nThe answer is A",
+        "id": 36
+    },
+    {
+        "qestion": "The height of a triangle is decreased by 25% and its base increased by 45%. Its area will\nAnswer Choices: (A) decrease by 12.5% (B) increase by 8.75% (C) decrease by 25% (D) Increase by 25% (E) None of these",
+        "answer": "Let's think about the multi-choice question.\nLet the initial height be 100 and the base be 200 units.\n\u00e2\u02c6\u00b4 Area = 1/2 x 100 x 200 = 1000sq units\nNow, height = 75 units and base = 290 units\n\u00e2\u02c6\u00b4 New area = 1/2 x 75 x 290 = 10875\n\u00e2\u02c6\u00b4 Area is increased by (10875 - 10000)/10000 x 10\n= 8.75%\nThe answer is Option B",
+        "id": 37
+    },
+    {
+        "qestion": "A shop stores x kg of rice. The first customer buys half this amount plus half a kg of rice. The second customer buys half the remaining amount plus half a kg of rice. Then the third customer also buys half the remaining amount plus half a kg of rice. Thereafter, no rice is left in the shop. Which of the following best describes the value of x?\nAnswer Choices: (A) 2 \u2264 x \u2264 6 (B) 5 \u2264 x \u2264 8 (C) 9 \u2264 x \u2264 12 (D) 11 \u2264 x \u2264 14 (E) 13 \u2264 x \u2264 18",
+        "answer": "Let's think about the multi-choice question step by step.\nInitial quantity of the rice = x.\nThe first customer buys half the total rice and another half kg.\nRice purchased by first customer = (x/2) + (1/2)\nSo, rice left after the first customer =x - (x+1)/2 = (x-1)/2.\nNow the second customer buys half the left rice and another half kg.\nRice purchased by second customer = (x-1)/4 + (1/2) = (x+1) / 4.\nSo, rice left after the second customer = (x-1)/2 - (x+1)/4 = (x-3)/4.\nNow the third customer buys half the left rice and another half kg.\nRice purchased by third customer = (x-3)/8 + (1/2) = (x+1)/8.\nSo, rice left after the second customer= (x-3)/4 -(x+1)/8 = (x-7)/8\nGiven that (x-7) / 8 = 0 => x=7.\nThe answer is B",
+        "id": 38
+    },
+    {
+        "qestion": "What approximate value should come in place of the question mark (?) in each of the following equations ?\n27.874 x 15.01 3 = ?\nAnswer Choices: (A) 135 (B) 137 (C) 139 (D) 28 (E) 27",
+        "answer": "Let's solve the multi-choice question step by step.\n27.9 x 15 3 = 27 - 9 x 5 = 139.5\nThe answer is Option C",
+        "id": 39
+    },
+    {
+        "qestion": "Set A: {1, 3, 4, 6, 10, 12, 15}\nIf three numbers are randomly selected from set A without replacement, what is the probability that the sum of the three numbers is divisible by 3?\nAnswer Choices: (A) 3/14 (B) 2/7 (C) 9/14 (D) 5/7 (E) 4/35",
+        "answer": "Let's reason about the multi-choice question.\nusing probability you can solve: 4/7*3/6*2/5=4/35.\nThe answer is E",
+        "id": 40
+    },
+    {
+        "qestion": "A retailer bought a machine at a wholesale price of $90 and later on sold it after a 10% discount of the retail price. If the retailer made a profit equivalent to 20% of the whole price, what is the retail price of the machine?\nAnswer Choices: (A) 81 (B) 100 (C) 120 (D) 135 (E) 160",
+        "answer": "Let's solve the multi-choice question step by step.\nMy solution: Wholesale Price= 90\nRetail Price, be = x\nHe provides 10 % discount on Retail price= x-10 x/100\nThis Retail price = 20 % profit on Wholesale price\nx-10 x/100 = 90+ 1/5(90)\nx=120;\nThe answer is C",
+        "id": 41
+    },
+    {
+        "qestion": "A car is running at a speed of 110kmph. What distance will it cover in 9sec?\nAnswer Choices: (A) 100m (B) 279m (C) 180m (D) 200m (E) 250m",
+        "answer": "Let's reason about the multi-choice question.\nSpeed = 110kmph = 110*5/18 = 31 m/s\nDistance covered in 9sec = 31*9 = 279m\nThe answer is B",
+        "id": 42
+    },
+    {
+        "qestion": "The length of a room is 9 m and width is 4.75 m. What is the cost of paying the floor by slabs at the rate of Rs. 900 per sq. metre.\nAnswer Choices: (A) 25650 (B) 25750 (C) 26550 (D) 30750 (E) 38475",
+        "answer": "Let's think about the multi-choice question.\nArea = 9 \u00d7 4.75 sq. metre.\nCost for 1 sq. metre. = Rs. 900\nHence total cost = 9 \u00d7 4.75 \u00d7 900\n= 9 \u00d7 4275 = Rs. 38475\nThe answer is E.",
+        "id": 43
+    },
+    {
+        "qestion": "A\u2019s speed is 51/44 times that of B. If A and B run a race, what part of the length of the race should A give B as a head start, so that the race ends in a dead heat?\nAnswer Choices: (A) 1/51 (B) 4/51 (C) 7/51 (D) 3/44 (E) 7/44",
+        "answer": "Let's think about the multi-choice question step by step.\nWe have the ratio of A\u2019s speed and B\u2019s speed. This means, we know how much distance A covers compared with B in the same time.\nThis is what the beginning of the race will look like:\n(Start) A_________B______________________________\nIf A covers 51 meters, B covers 44 meters in that time. So if the race is 51 meters long, when A reaches the finish line, B would be 7 meters behind him. If we want the race to end in a dead heat, we want B to be at the finish line too at the same time. This means B should get a head start of 7 meters so that he doesn\u2019t need to cover that. In that case, the time required by A (to cover 51 meters) would be the same as the time required by B (to cover 44 meters) to reach the finish line.\nSo B should get a head start of 7/51th of the race.\nThe answer is C",
+        "id": 44
+    },
+    {
+        "qestion": "David leaves home everyday at 4 p.m to pick his son from school and returns home at 6 p.m. One day, the school was over at 4 p.m and the son started walking home from school. David, unaware of this, starts from home as usual and meets his son on the way and returns home with him 15 minutes early. If the speed of David is 30 km\\hr, find the speed of his son.\nAnswer Choices: (A) 15km/hr (B) 6 km/hr (C) 4.28 km/hr (D) 9 km/hr (E) 4.12 km/hr",
+        "answer": "Let's reason about the multi-choice question.\nDavid leaves home everyday at 4 p.m to pick his son from school and returns home at 6 p.m. One day, the school was over at 4 p.m and the son started walking home from school. David, unaware of this, starts from home as usual and meets his son on the way and returns home with him 15 minutes early. If the speed of David is 30 km\\hr, find the speed of his son.\nThe distance from home to school is 30 km. The round trip distance = 60 km. Because he returns home 15 minutes early, I thought it might be easier to break his trip up into 8 identical 15 minute blocks, each of which he traveled at 7.5 km/hour.\nBecause we are dealing with a round trip here,David would have stopped 7.5 minutes short of the school. This means he traveled Distance=rate* time .5Km/hour*52.5 minutes or 26.25 KM. His son therefore traveled 3.75km/hour by the time he met his dad at 4:52.5. It took the son 52.5 minutes to travel 3.75 km. Because we are trying to find the son's rate per hour (i.e. 60 minutes) and we have his speed for 52.5 minutes it's best to convert to km/minute then multiply by 60 to get km/hour\n3.75km/52.5 = .07 km/minute\n.07km/minute*60 minutes = 4.28 km/hour.\nThe answer is C. 4.28 km/hr",
+        "id": 45
+    },
+    {
+        "qestion": "A fort had provision of food for 150 men for 45 days. After 15 days, 10 men left the fort. The number of days for which the remaining food will last, is:\nAnswer Choices: (A) 32 (B) 37\t1/4 (C) 42 (D) 54 (E) 45",
+        "answer": "Let's think about the multi-choice question step by step.\nwe have food for 150 men for 45 days.\nAfter 15 days food left for 150 men for 30 days.\nso\n150 : 30\nnow we have 140 men and x days\n140 : 150 :: 30 : x\nx = (150*30)/140 = 32 days.\nThe answer is A",
+        "id": 46
+    },
+    {
+        "qestion": "A certain car dealership sells economy cars, luxury cars, and sport utility vehicles. The ratio of economy to luxury cars is 3:2. The ratio of economy cars to sport utility vehicles is 4:1. What is the ratio of luxury cars to sport utility vehicles?\nAnswer Choices: (A) 9:8 (B) 8:3 (C) 3:2 (D) 2:3 (E) 1:2",
+        "answer": "Let's think about the multi-choice question step by step.\nThe ratio of economy to luxury cars is 3:2 --> E:L = 3:2 = 12:8.\nThe ratio of economy cars to sport utility vehicles is 4:1 --> E:S = 4:1 = 12:3.\nThus, L:S = 8:3.\nThe answer is B.",
+        "id": 47
+    },
+    {
+        "qestion": "The length and the breadth of a rectangle are in the ratio of 3 : 2 respectively. If the sides of the rectangle are extended on each side by 1 metre, the ratio of length to breadth becomes 10 : 7. Find the area of the original rectangle in square metres.\nAnswer Choices: (A) 256 (B) 150 (C) 280 (D) Data inadequate (E) None of these",
+        "answer": "Let's reason about the multi-choice question.\nLet the length and breadth be l and b respectively.\nl\u2044b = 3\u20442 or l = 3\u20442b .....(i)\nl+1/b+1=10/7 or 7l - 10b = 3 .....(ii)\nFrom eq. (i)\n10.5b \u2013 l 0b = 6 or, 0.5b = 3 or, b = 6 and l = 9\nArea = l \u00d7 b = 6 \u00d7 9 = 54 m2\nThe answer is E",
+        "id": 48
+    },
+    {
+        "qestion": "One fourth of a solution that was 12% salt by weight was replaced by a second solution resulting in a solution that was 16 percent sugar by weight. The second solution was what percent salt by weight?\nAnswer Choices: (A) 28% (B) 34% (C) 22% (D) 18% (E) 8.5%",
+        "answer": "Let's think about the multi-choice question step by step.\nconsider total solution to be 100 liters and in this case you'll have: 75*0.12+25*x=100*0.16 --> x=0.28.\nThe answer is A.",
+        "id": 49
+    },
+    {
+        "qestion": "A man can swim in still water at 12 km/h, but takes twice as long to swim upstream than downstream. The speed of the stream is?\nAnswer Choices: (A) 4 (B) 4.2 (C) 5.3 (D) 1.5 (E) 5.2",
+        "answer": "Let's think about the multi-choice question.\nM = 12\nS = x\nDS = 12 + x\nUS = 12 - x\n12 + x = (12 - x)2\n12 + x = 24 -2x\n3x = 12\nx = 4\nThe answer is A",
+        "id": 50
+    }
+]

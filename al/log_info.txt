@@ -1,0 +1,1648 @@
+----------------------------------
+time : 2025-10-03 20:15:33
+task : choice
+server : qwen32b
+client : qwen0.6b, qwen1.7b, qwen4b, 
+[round : 0]
+---finetune---
+communication cost : 6.957736015319824 MB
+qwen1.7b; result:0.69
+qwen0.6b; result:0.344
+qwen4b; result:0.816
+qwen32b; result:0.44066666666666665
+time : 1638.5200312137604s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 7.013671875 MB
+qwen1.7b; result:0.682
+qwen0.6b; result:0.314
+qwen4b; result:0.816
+qwen32b; result:0.45066666666666666
+time : 2770.9625260829926s
+[round : 2]
+---culculate loss---
+communication cost : 7.036106109619141 MB
+---finetune---
+qwen0.6b; result:0.408
+qwen1.7b; result:0.684
+qwen4b; result:0.812
+qwen32b; result:0.43466666666666665
+time : 2399.377466917038s
+[round : 3]
+---culculate loss---
+communication cost : 6.409161567687988 MB
+---finetune---
+qwen1.7b; result:0.704
+qwen0.6b; result:0.408
+qwen4b; result:0.818
+qwen32b; result:0.448
+time : 2715.3428831100464s
+[round : 4]
+---culculate loss---
+communication cost : 6.373828887939453 MB
+---finetune---
+qwen0.6b; result:0.448
+qwen1.7b; result:0.698
+qwen4b; result:0.822
+qwen32b; result:0.498
+time : 2572.278998851776s
+----------------------------------
+----------------------------------
+time : 2025-10-03 23:51:45
+task : choice
+server : qwen32b
+client : qwen0.6b, qwen1.7b, qwen4b, 
+[round : 0]
+---finetune---
+communication cost : 10.419921875 MB
+qwen0.6b; result:0.324
+qwen1.7b; result:0.408
+qwen4b; result:0.51
+qwen32b; result:0.26066666666666666
+time : 1653.6904561519623s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 10.434366226196289 MB
+qwen0.6b; result:0.334
+qwen1.7b; result:0.39
+qwen4b; result:0.508
+qwen32b; result:0.26066666666666666
+time : 2952.618509054184s
+[round : 2]
+---culculate loss---
+communication cost : 10.420353889465332 MB
+---finetune---
+qwen0.6b; result:0.318
+qwen1.7b; result:0.4
+qwen4b; result:0.612
+qwen32b; result:0.25866666666666666
+time : 2431.99911570549s
+[round : 3]
+---culculate loss---
+communication cost : 10.403043746948242 MB
+---finetune---
+qwen0.6b; result:0.34
+qwen1.7b; result:0.4
+qwen4b; result:0.644
+qwen32b; result:0.26
+time : 3382.438585996628s
+[round : 4]
+---culculate loss---
+communication cost : 10.373708724975586 MB
+---finetune---
+qwen0.6b; result:0.35
+qwen1.7b; result:0.408
+qwen4b; result:0.636
+qwen32b; result:0.2613333333333333
+time : 3091.111317396164s
+----------------------------------
+----------------------------------
+time : 2025-10-04 03:45:44
+task : choice
+server : qwen72b
+client : gemma2b, llama8b, qwen32b, 
+[round : 0]
+---finetune---
+communication cost : 5.566610336303711 MB
+gemma2b; result:0.192
+llama8b; result:0.402
+qwen32b; result:0.45
+qwen72b; result:0.8306666666666667
+time : 3455.6501519680023s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 4.976408004760742 MB
+gemma2b; result:0.214
+llama8b; result:0.446
+qwen32b; result:0.466
+qwen72b; result:0.818
+time : 5770.40297293663s
+[round : 2]
+---culculate loss---
+communication cost : 4.913704872131348 MB
+---finetune---
+gemma2b; result:0.22
+llama8b; result:0.428
+qwen32b; result:0.484
+qwen72b; result:0.7873333333333333
+time : 3825.3319001197815s
+[round : 3]
+---culculate loss---
+communication cost : 4.897443771362305 MB
+---finetune---
+gemma2b; result:0.22
+llama8b; result:0.428
+qwen32b; result:0.45
+qwen72b; result:0.7953333333333333
+time : 3822.8270802497864s
+[round : 4]
+---culculate loss---
+communication cost : 4.941825866699219 MB
+---finetune---
+gemma2b; result:0.222
+llama8b; result:0.432
+qwen32b; result:0.474
+qwen72b; result:0.786
+time : 3854.3109328746796s
+----------------------------------
+
+----------------------------------
+time : 2025-10-04 13:54:39
+task : choice
+server : qwen32b
+client : qwen0.6b, qwen1.7b, qwen4b, 
+[round : 0]
+---finetune---
+communication cost : 10.400458335876465 MB
+qwen0.6b; result:0.324
+qwen1.7b; result:0.43
+qwen4b; result:0.486
+qwen32b; result:0.266
+time : 1676.8037774562836s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 10.420193672180176 MB
+qwen0.6b; result:0.336
+qwen1.7b; result:0.412
+qwen4b; result:0.508
+qwen32b; result:0.26
+time : 2973.0744149684906s
+[round : 2]
+---culculate loss---
+communication cost : 10.421730995178223 MB
+---finetune---
+qwen0.6b; result:0.356
+qwen1.7b; result:0.378
+qwen4b; result:0.49
+qwen32b; result:0.26
+time : 2187.7566730976105s
+[round : 3]
+---culculate loss---
+communication cost : 10.459726333618164 MB
+---finetune---
+qwen0.6b; result:0.364
+qwen1.7b; result:0.396
+qwen4b; result:0.496
+qwen32b; result:0.264
+time : 2261.844924926758s
+[round : 4]
+---culculate loss---
+communication cost : 10.44597053527832 MB
+---finetune---
+qwen0.6b; result:0.362
+qwen1.7b; result:0.398
+qwen4b; result:0.48
+qwen32b; result:0.258
+time : 2232.4656052589417s
+----------------------------------
+----------------------------------
+time : 2025-10-04 17:10:40
+task : choice
+server : qwen32b
+client : qwen0.6b, qwen1.7b, qwen4b, 
+[round : 0]
+---finetune---
+communication cost : 10.443435668945312 MB
+qwen0.6b; result:0.336
+qwen1.7b; result:0.404
+qwen4b; result:0.486
+qwen32b; result:0.25533333333333336
+time : 1654.902824640274s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 10.41730785369873 MB
+qwen0.6b; result:0.322
+qwen1.7b; result:0.376
+qwen4b; result:0.51
+qwen32b; result:0.25333333333333335
+time : 2953.858129501343s
+[round : 2]
+---culculate loss---
+communication cost : 10.426674842834473 MB
+---finetune---
+qwen0.6b; result:0.332
+qwen1.7b; result:0.386
+qwen4b; result:0.552
+qwen32b; result:0.25733333333333336
+time : 2367.621598005295s
+[round : 3]
+---culculate loss---
+communication cost : 10.441816329956055 MB
+---finetune---
+qwen0.6b; result:0.356
+qwen1.7b; result:0.398
+qwen4b; result:0.562
+qwen32b; result:0.25533333333333336
+time : 2843.6713201999664s
+[round : 4]
+---culculate loss---
+communication cost : 10.453330039978027 MB
+---finetune---
+qwen0.6b; result:0.348
+qwen1.7b; result:0.404
+qwen4b; result:0.63
+qwen32b; result:0.25533333333333336
+time : 3001.4549293518066s
+----------------------------------
+----------------------------------
+time : 2025-10-04 21:35:56
+task : choice
+server : qwen72b
+client : gemma2b, llama8b, qwen32b, 
+[round : 0]
+---finetune---
+communication cost : 4.578916549682617 MB
+gemma2b; result:0.2
+llama8b; result:0.364
+qwen32b; result:0.252
+qwen72b; result:0.492
+time : 3437.3424875736237s
+[round : 1]
+---culculate loss---
+---finetune---
+time : 1888.3273711204529s
+[round : 2]
+---culculate loss---
+---finetune---
+time : 0.9689815044403076s
+[round : 3]
+---culculate loss---
+---finetune---
+time : 0.8770508766174316s
+[round : 4]
+---culculate loss---
+---finetune---
+time : 0.8800473213195801s
+----------------------------------
+----------------------------------
+time : 2025-10-04 23:39:39
+task : choice
+server : qwen72b
+client : gemma2b, llama8b, qwen32b, 
+[round : 0]
+---finetune---
+communication cost : 4.552972793579102 MB
+gemma2b; result:0.208
+llama8b; result:0.382
+qwen32b; result:0.258
+qwen72b; result:0.49266666666666664
+time : 3820.987228870392s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 4.366898536682129 MB
+gemma2b; result:0.202
+llama8b; result:0.354
+qwen32b; result:0.256
+qwen72b; result:0.49666666666666665
+time : 5217.5630350112915s
+[round : 2]
+---culculate loss---
+communication cost : 4.352935791015625 MB
+---finetune---
+gemma2b; result:0.186
+llama8b; result:0.352
+qwen32b; result:0.26
+qwen72b; result:0.5133333333333333
+time : 3697.9526188373566s
+[round : 3]
+---culculate loss---
+communication cost : 4.458937644958496 MB
+---finetune---
+gemma2b; result:0.22
+llama8b; result:0.358
+qwen32b; result:0.266
+qwen72b; result:0.542
+time : 3643.6231229305267s
+[round : 4]
+---culculate loss---
+communication cost : 4.404971122741699 MB
+---finetune---
+gemma2b; result:0.226
+llama8b; result:0.328
+qwen32b; result:0.252
+qwen72b; result:0.5526666666666666
+time : 3639.082504272461s
+----------------------------------
+
+----------------------------------
+time : 2025-10-05 12:24:12
+task : choice
+server : qwen32b
+client : qwen8b, llama8b, internlm8b, 
+[round : 0]
+---finetune---
+communication cost : 4.0933637619018555 MB
+llama8b; result:0.394
+internlm8b; result:0.578
+qwen8b; result:0.624
+qwen32b; result:0.25666666666666665
+time : 2382.2868633270264s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 3.8420352935791016 MB
+llama8b; result:0.42
+internlm8b; result:0.58
+qwen8b; result:0.718
+qwen32b; result:0.2633333333333333
+time : 3538.844638824463s
+[round : 2]
+---culculate loss---
+communication cost : 3.842723846435547 MB
+---finetune---
+llama8b; result:0.434
+internlm8b; result:0.564
+qwen8b; result:0.724
+qwen32b; result:0.2613333333333333
+time : 3152.9967381954193s
+[round : 3]
+---culculate loss---
+communication cost : 3.3430376052856445 MB
+---finetune---
+llama8b; result:0.43
+qwen8b; result:0.7
+internlm8b; result:0.55
+qwen32b; result:0.284
+time : 3225.3561017513275s
+[round : 4]
+---culculate loss---
+communication cost : 3.2324085235595703 MB
+---finetune---
+llama8b; result:0.436
+qwen8b; result:0.678
+internlm8b; result:0.532
+qwen32b; result:0.2853333333333333
+time : 2168.128424882889s
+----------------------------------
+----------------------------------
+time : 2025-10-05 16:30:29
+task : choice
+server : qwen32b
+client : qwen8b, llama8b, internlm8b, 
+[round : 0]
+---finetune---
+communication cost : 3.9844303131103516 MB
+llama8b; result:0.456
+internlm8b; result:0.55
+qwen8b; result:0.796
+qwen32b; result:0.42533333333333334
+time : 1944.519537448883s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 3.933319091796875 MB
+llama8b; result:0.432
+qwen8b; result:0.788
+internlm8b; result:0.518
+qwen32b; result:0.43066666666666664
+time : 3105.1002912521362s
+[round : 2]
+---culculate loss---
+communication cost : 3.9263782501220703 MB
+---finetune---
+llama8b; result:0.46
+qwen8b; result:0.786
+internlm8b; result:0.442
+qwen32b; result:0.448
+time : 2904.5901176929474s
+[round : 3]
+---culculate loss---
+communication cost : 3.9162425994873047 MB
+---finetune---
+llama8b; result:0.48
+internlm8b; result:0.494
+qwen8b; result:0.796
+qwen32b; result:0.44866666666666666
+time : 2292.6821031570435s
+[round : 4]
+---culculate loss---
+communication cost : 3.716444969177246 MB
+---finetune---
+llama8b; result:0.472
+qwen8b; result:0.79
+internlm8b; result:0.488
+qwen32b; result:0.474
+time : 2847.2404952049255s
+----------------------------------
+----------------------------------
+FedMKT start
+time : 2025-10-05 20:30:22
+task : choice
+server : qwen32b
+client : qwen0.6b, qwen1.7b, qwen4b, 
+[round : 0]
+client finetune start
+client finetune end
+client eval start
+qwen1.7b; result:0.676
+qwen0.6b; result:0.376
+qwen4b; result:0.826
+client eval end
+client generate start
+client generate start
+server finetune start
+server finetune end
+server eval start
+qwen32b; result:0.432
+server eval end
+server generate start
+communication cost : 3.0580358505249023 MB
+server generate end
+[round : 1]
+client finetune start
+client finetune end
+client eval start
+qwen1.7b; result:0.68
+qwen0.6b; result:0.378
+qwen4b; result:0.806
+client eval end
+client generate start
+client generate start
+server finetune start
+server finetune end
+server eval start
+qwen32b; result:0.43133333333333335
+server eval end
+server generate start
+communication cost : 3.0025882720947266 MB
+server generate end
+[round : 2]
+client finetune start
+client finetune end
+client eval start
+qwen1.7b; result:0.686
+qwen0.6b; result:0.378
+qwen4b; result:0.82
+client eval end
+FedMKT end
+----------------------------------
+----------------------------------
+FedMKT start
+time : 2025-10-05 22:25:56
+task : choice
+server : qwen32b
+client : qwen0.6b, qwen1.7b, qwen4b, 
+[round : 0]
+client finetune start
+client finetune end
+client eval start
+qwen0.6b; result:0.302
+qwen1.7b; result:0.386
+qwen4b; result:0.49
+client eval end
+client generate start
+client generate start
+server finetune start
+server finetune end
+server eval start
+qwen32b; result:0.26
+server eval end
+server generate start
+communication cost : 3.7149181365966797 MB
+server generate end
+[round : 1]
+client finetune start
+client finetune end
+client eval start
+----------------------------------
+FedMKT start
+time : 2025-10-06 03:22:33
+task : choice
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+client finetune start
+client finetune end
+client eval start
+llama8b; result:0.346
+gemma2b; result:0.192
+gemma27b; result:0.356
+client eval end
+client generate start
+client generate start
+server finetune start
+server finetune end
+server eval start
+qwen32b; result:0.25533333333333336
+server eval end
+server generate start
+communication cost : 3.036581039428711 MB
+server generate end
+time : 3092.5085847377777s
+[round : 1]
+client finetune start
+client finetune end
+client eval start
+llama8b; result:0.354
+gemma2b; result:0.184
+gemma27b; result:0.412
+client eval end
+client generate start
+client generate start
+server finetune start
+server finetune end
+server eval start
+qwen32b; result:0.258
+server eval end
+server generate start
+communication cost : 3.019057273864746 MB
+server generate end
+time : 2948.788449525833s
+[round : 2]
+client finetune start
+client finetune end
+client eval start
+gemma2b; result:0.176
+llama8b; result:0.376
+gemma27b; result:0.436
+client eval end
+FedMKT end
+----------------------------------
+----------------------------------
+FedMKT start
+time : 2025-10-06 09:37:05
+task : choice
+server : qwen32b
+client : qwen8b, llama8b, internlm8b, 
+[round : 0]
+client finetune start
+client finetune end
+client eval start
+llama8b; result:0.366
+qwen8b; result:0.458
+internlm8b; result:0.572
+client eval end
+client generate start
+client generate start
+server finetune start
+server finetune end
+server eval start
+qwen32b; result:0.26266666666666666
+server eval end
+server generate start
+communication cost : 3.2445716857910156 MB
+server generate end
+time : 2090.044482946396s
+[round : 1]
+client finetune start
+client finetune end
+client eval start
+llama8b; result:0.356
+qwen8b; result:0.456
+internlm8b; result:0.604
+client eval end
+client generate start
+client generate start
+server finetune start
+server finetune end
+server eval start
+qwen32b; result:0.25733333333333336
+server eval end
+server generate start
+communication cost : 3.2856197357177734 MB
+server generate end
+time : 2147.0733981132507s
+[round : 2]
+client finetune start
+client finetune end
+client eval start
+llama8b; result:0.364
+qwen8b; result:0.44
+internlm8b; result:0.578
+client eval end
+FedMKT end
+----------------------------------
+----------------------------------
+FedMKT start
+time : 2025-10-06 11:12:15
+task : choice
+server : qwen32b
+client : qwen8b, llama8b, internlm8b, 
+[round : 0]
+client finetune start
+client finetune end
+client eval start
+llama8b; result:0.41
+internlm8b; result:0.516
+qwen8b; result:0.814
+client eval end
+client generate start
+client generate start
+server finetune start
+server finetune end
+server eval start
+qwen32b; result:0.436
+server eval end
+server generate start
+communication cost : 2.661200523376465 MB
+server generate end
+time : 2007.7861449718475s
+[round : 1]
+client finetune start
+client finetune end
+client eval start
+internlm8b; result:0.522
+qwen8b; result:0.806
+llama8b; result:0.388
+client eval end
+client generate start
+client generate start
+server finetune start
+server finetune end
+server eval start
+qwen32b; result:0.4573333333333333
+server eval end
+server generate start
+communication cost : 2.7039918899536133 MB
+server generate end
+time : 2039.2079758644104s
+[round : 2]
+client finetune start
+client finetune end
+client eval start
+qwen8b; result:0.806
+llama8b; result:0.392
+internlm8b; result:0.488
+client eval end
+FedMKT end
+----------------------------------
+----------------------------------
+WASP start
+time : 2025-10-06 14:27:43
+task : choice
+server : qwen32b
+client : qwen0.6b, qwen1.7b, qwen4b, 
+[round : 0]
+finetune start
+finetune end
+eval start
+qwen1.7b; result:0.69
+qwen0.6b; result:0.396
+qwen4b; result:0.81
+qwen32b; result:0.43066666666666664
+eval end
+generate start
+communication cost : 4.074704170227051 MB
+generate end
+time : 1278.1482543945312 seconds
+[round : 1]
+finetune start
+finetune end
+eval start
+qwen1.7b; result:0.684
+qwen0.6b; result:0.402
+qwen4b; result:0.826
+qwen32b; result:0.43733333333333335
+eval end
+generate start
+communication cost : 4.145537376403809 MB
+generate end
+time : 1276.4323346614838 seconds
+[round : 2]
+finetune start
+finetune end
+eval start
+----------------------------------
+WASP start
+time : 2025-10-06 17:12:52
+task : choice
+server : qwen32b
+client : qwen0.6b, qwen1.7b, qwen4b, 
+[round : 0]
+finetune start
+finetune end
+eval start
+qwen0.6b; result:0.322
+qwen1.7b; result:0.378
+qwen4b; result:0.488
+qwen32b; result:0.24866666666666667
+eval end
+generate start
+communication cost : 6.466290473937988 MB
+generate end
+time : 1056.2790083885193 seconds
+[round : 1]
+finetune start
+finetune end
+eval start
+qwen0.6b; result:0.314
+qwen1.7b; result:0.402
+qwen4b; result:0.476
+qwen32b; result:0.26
+eval end
+generate start
+communication cost : 6.482481956481934 MB
+generate end
+time : 1283.3069474697113 seconds
+[round : 2]
+finetune start
+finetune end
+eval start
+qwen0.6b; result:0.312
+qwen1.7b; result:0.406
+qwen4b; result:0.494
+qwen32b; result:0.2673333333333333
+eval end
+generate start
+communication cost : 6.483717918395996 MB
+generate end
+time : 1320.978455543518 seconds
+WASP end
+----------------------------------
+----------------------------------
+WASP start
+time : 2025-10-06 18:16:17
+task : choice
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+finetune start
+finetune end
+eval start
+llama8b; result:0.35
+gemma2b; result:0.178
+gemma27b; result:0.372
+qwen32b; result:0.258
+eval end
+generate start
+communication cost : 4.389316558837891 MB
+generate end
+time : 2042.8418703079224 seconds
+[round : 1]
+finetune start
+finetune end
+eval start
+llama8b; result:0.36
+gemma2b; result:0.182
+gemma27b; result:0.316
+qwen32b; result:0.264
+eval end
+generate start
+communication cost : 4.341008186340332 MB
+generate end
+time : 1638.1254880428314 seconds
+[round : 2]
+finetune start
+finetune end
+eval start
+llama8b; result:0.364
+gemma2b; result:0.194
+gemma27b; result:0.344
+qwen32b; result:0.26066666666666666
+eval end
+generate start
+communication cost : 4.236964225769043 MB
+generate end
+time : 1721.6537942886353 seconds
+WASP end
+----------------------------------
+----------------------------------
+WASP start
+time : 2025-10-06 19:59:26
+task : choice
+server : qwen72b
+client : gemma2b, llama8b, qwen32b, 
+[round : 0]
+finetune start
+finetune end
+eval start
+llama8b; result:0.38
+gemma2b; result:0.178
+qwen32b; result:0.268
+qwen72b; result:0.49533333333333335
+eval end
+generate start
+communication cost : 4.35972785949707 MB
+generate end
+time : 3108.1484608650208 seconds
+[round : 1]
+finetune start
+finetune end
+eval start
+llama8b; result:0.394
+gemma2b; result:0.188
+qwen32b; result:0.266
+qwen72b; result:0.49
+eval end
+generate start
+communication cost : 4.345965385437012 MB
+generate end
+time : 2367.045754432678 seconds
+[round : 2]
+finetune start
+finetune end
+eval start
+llama8b; result:0.396
+gemma2b; result:0.194
+qwen32b; result:0.256
+qwen72b; result:0.49
+eval end
+generate start
+communication cost : 4.23940372467041 MB
+generate end
+time : 2165.560182094574 seconds
+WASP end
+----------------------------------
+----------------------------------
+WASP start
+time : 2025-10-06 22:25:03
+task : choice
+server : qwen32b
+client : qwen8b, llama8b, internlm8b, 
+[round : 0]
+finetune start
+finetune end
+eval start
+llama8b; result:0.386
+internlm8b; result:0.562
+qwen8b; result:0.476
+qwen32b; result:0.25933333333333336
+eval end
+generate start
+----------------------------------
+WASP start
+time : 2025-10-06 23:18:23
+task : choice
+server : qwen32b
+client : qwen8b, llama8b, internlm8b, 
+[round : 0]
+finetune start
+finetune end
+eval start
+llama8b; result:0.376
+internlm8b; result:0.582
+qwen8b; result:0.494
+qwen32b; result:0.2613333333333333
+eval end
+generate start
+communication cost : 4.627688407897949 MB
+generate end
+time : 1232.8522124290466 seconds
+[round : 1]
+finetune start
+finetune end
+eval start
+llama8b; result:0.382
+internlm8b; result:0.574
+qwen8b; result:0.552
+qwen32b; result:0.26066666666666666
+eval end
+generate start
+communication cost : 4.555658340454102 MB
+generate end
+time : 1377.2968227863312 seconds
+[round : 2]
+finetune start
+finetune end
+eval start
+llama8b; result:0.382
+internlm8b; result:0.548
+qwen8b; result:0.61
+qwen32b; result:0.25666666666666665
+eval end
+generate start
+communication cost : 4.511004447937012 MB
+generate end
+time : 1406.7435457706451 seconds
+WASP end
+----------------------------------
+
+----------------------------------
+time : 2025-10-07 00:38:18
+task : choice
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+---finetune---
+communication cost : 4.59105110168457 MB
+llama8b; result:0.344
+gemma2b; result:0.196
+gemma27b; result:0.374
+qwen32b; result:0.258
+time : 2697.3093061447144s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 4.014896392822266 MB
+llama8b; result:0.438
+gemma2b; result:0.194
+gemma27b; result:0.462
+qwen32b; result:0.25933333333333336
+time : 4314.108061313629s
+[round : 2]
+---culculate loss---
+communication cost : 4.334445953369141 MB
+---finetune---
+llama8b; result:0.392
+gemma2b; result:0.206
+gemma27b; result:0.382
+qwen32b; result:0.26266666666666666
+time : 3075.229337453842s
+[round : 3]
+---culculate loss---
+communication cost : 4.356684684753418 MB
+---finetune---
+gemma2b; result:0.202
+llama8b; result:0.378
+gemma27b; result:0.396
+qwen32b; result:0.26266666666666666
+time : 2919.8001420497894s
+[round : 4]
+---culculate loss---
+communication cost : 4.339996337890625 MB
+---finetune---
+gemma2b; result:0.206
+llama8b; result:0.364
+gemma27b; result:0.388
+qwen32b; result:0.25866666666666666
+time : 2929.767157316208s
+----------------------------------
+----------------------------------
+time : 2025-10-07 05:05:18
+task : choice
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+---finetune---
+communication cost : 4.5904083251953125 MB
+llama8b; result:0.344
+gemma2b; result:0.186
+gemma27b; result:0.35
+qwen32b; result:0.26
+time : 2724.271842479706s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 4.337119102478027 MB
+llama8b; result:0.424
+gemma2b; result:0.194
+gemma27b; result:0.468
+qwen32b; result:0.25733333333333336
+time : 4058.991137742996s
+[round : 2]
+---culculate loss---
+communication cost : 4.324268341064453 MB
+---finetune---
+llama8b; result:0.418
+gemma2b; result:0.208
+gemma27b; result:0.426
+qwen32b; result:0.25733333333333336
+time : 2733.0499856472015s
+[round : 3]
+---culculate loss---
+communication cost : 4.355433464050293 MB
+---finetune---
+llama8b; result:0.4
+gemma2b; result:0.186
+gemma27b; result:0.364
+qwen32b; result:0.2633333333333333
+time : 3139.293051958084s
+[round : 4]
+---culculate loss---
+communication cost : 4.408970832824707 MB
+---finetune---
+gemma2b; result:0.192
+llama8b; result:0.378
+gemma27b; result:0.374
+qwen32b; result:0.25466666666666665
+time : 2761.7255861759186s
+----------------------------------
+----------------------------------
+time : 2025-10-07 09:26:38
+task : choice
+server : qwen72b
+client : gemma2b, llama8b, qwen32b, 
+[round : 0]
+---finetune---
+communication cost : 4.735504150390625 MB
+gemma2b; result:0.202
+llama8b; result:0.36
+qwen32b; result:0.254
+qwen72b; result:0.49533333333333335
+time : 3533.540897130966s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 4.60072135925293 MB
+gemma2b; result:0.196
+llama8b; result:0.364
+qwen32b; result:0.276
+qwen72b; result:0.5053333333333333
+time : 5624.548687696457s
+[round : 2]
+---culculate loss---
+communication cost : 4.580314636230469 MB
+---finetune---
+gemma2b; result:0.212
+llama8b; result:0.374
+qwen32b; result:0.262
+qwen72b; result:0.518
+time : 4311.816823005676s
+[round : 3]
+---culculate loss---
+communication cost : 4.559352874755859 MB
+---finetune---
+gemma2b; result:0.212
+llama8b; result:0.364
+qwen32b; result:0.242
+qwen72b; result:0.5553333333333333
+time : 4599.581828117371s
+[round : 4]
+---culculate loss---
+communication cost : 4.562461853027344 MB
+---finetune---
+gemma2b; result:0.202
+llama8b; result:0.384
+qwen32b; result:0.268
+qwen72b; result:0.548
+time : 3992.1476798057556s
+----------------------------------
+----------------------------------
+time : 2025-10-07 16:00:24
+task : choice
+server : qwen72b
+client : gemma2b, llama8b, qwen32b, 
+[round : 0]
+---finetune---
+communication cost : 4.7471723556518555 MB
+llama8b; result:0.362
+gemma2b; result:0.19
+qwen32b; result:0.25
+qwen72b; result:0.49466666666666664
+time : 3463.3059549331665s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 4.5661516189575195 MB
+gemma2b; result:0.182
+llama8b; result:0.364
+qwen32b; result:0.274
+qwen72b; result:0.49533333333333335
+time : 5155.436107873917s
+[round : 2]
+---culculate loss---
+communication cost : 4.561762809753418 MB
+---finetune---
+gemma2b; result:0.202
+llama8b; result:0.364
+qwen32b; result:0.26
+qwen72b; result:0.5153333333333333
+time : 4155.503356456757s
+[round : 3]
+---culculate loss---
+communication cost : 4.5551862716674805 MB
+---finetune---
+gemma2b; result:0.21
+llama8b; result:0.358
+qwen32b; result:0.266
+qwen72b; result:0.536
+time : 3774.851457595825s
+[round : 4]
+---culculate loss---
+communication cost : 4.571915626525879 MB
+---finetune---
+gemma2b; result:0.198
+llama8b; result:0.364
+qwen32b; result:0.268
+qwen72b; result:0.5466666666666666
+time : 3748.854569673538s
+----------------------------------
+
+----------------------------------
+time : 2025-10-10 14:26:13
+task : choice
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+---finetune---
+communication cost : 4.5832672119140625 MB
+llama8b; result:0.34
+gemma2b; result:0.186
+gemma27b; result:0.374
+qwen32b; result:0.25866666666666666
+time : 2772.9365952014923s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 4.354308128356934 MB
+llama8b; result:0.42
+gemma2b; result:0.204
+gemma27b; result:0.472
+qwen32b; result:0.2693333333333333
+time : 4181.809923887253s
+[round : 2]
+---culculate loss---
+communication cost : 4.323569297790527 MB
+---finetune---
+llama8b; result:0.402
+gemma2b; result:0.214
+gemma27b; result:0.426
+qwen32b; result:0.254
+time : 3430.7177290916443s
+[round : 3]
+---culculate loss---
+communication cost : 4.3793439865112305 MB
+---finetune---
+gemma2b; result:0.226
+llama8b; result:0.31
+gemma27b; result:0.42
+qwen32b; result:0.25866666666666666
+time : 3268.06023645401s
+[round : 4]
+---culculate loss---
+communication cost : 4.373658180236816 MB
+---finetune---
+gemma2b; result:0.208
+llama8b; result:0.27
+gemma27b; result:0.394
+qwen32b; result:0.2806666666666667
+time : 3290.5859458446503s
+----------------------------------
+----------------------------------
+time : 2025-10-10 19:13:02
+task : choice
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+---finetune---
+communication cost : 4.586465835571289 MB
+llama8b; result:0.336
+gemma2b; result:0.194
+gemma27b; result:0.384
+qwen32b; result:0.25733333333333336
+time : 2774.4017696380615s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 4.3306169509887695 MB
+llama8b; result:0.428
+gemma2b; result:0.202
+gemma27b; result:0.46
+qwen32b; result:0.26266666666666666
+time : 4235.521356582642s
+[round : 2]
+---culculate loss---
+communication cost : 4.337586402893066 MB
+---finetune---
+llama8b; result:0.396
+gemma2b; result:0.196
+gemma27b; result:0.372
+qwen32b; result:0.26066666666666666
+time : 2925.0946526527405s
+[round : 3]
+---culculate loss---
+communication cost : 4.3505048751831055 MB
+---finetune---
+gemma2b; result:0.214
+llama8b; result:0.35
+gemma27b; result:0.33
+qwen32b; result:0.25066666666666665
+time : 3230.7980268001556s
+[round : 4]
+---culculate loss---
+communication cost : 4.338592529296875 MB
+---finetune---
+gemma2b; result:0.202
+llama8b; result:0.292
+gemma27b; result:0.34
+qwen32b; result:0.25466666666666665
+time : 3056.3878514766693s
+----------------------------------
+----------------------------------
+time : 2025-10-11 11:06:54
+task : quail
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+---finetune---
+communication cost : 13.320712089538574 MB
+gemma2b; result:0.454
+llama8b; result:0.418
+gemma27b; result:0.642
+qwen32b; result:0.4146666666666667
+time : 2804.8190281391144s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 13.430691719055176 MB
+llama8b; result:0.426
+gemma2b; result:0.444
+gemma27b; result:0.562
+qwen32b; result:0.42
+time : 4102.362664937973s
+[round : 2]
+---culculate loss---
+communication cost : 13.45926570892334 MB
+---finetune---
+gemma2b; result:0.454
+llama8b; result:0.506
+gemma27b; result:0.662
+qwen32b; result:0.3993333333333333
+time : 3267.8433101177216s
+[round : 3]
+---culculate loss---
+communication cost : 13.734517097473145 MB
+---finetune---
+gemma2b; result:0.468
+llama8b; result:0.51
+gemma27b; result:0.688
+qwen32b; result:0.43466666666666665
+time : 3827.257642507553s
+[round : 4]
+---culculate loss---
+communication cost : 13.833470344543457 MB
+---finetune---
+gemma2b; result:0.496
+llama8b; result:0.54
+gemma27b; result:0.69
+qwen32b; result:0.41
+time : 2919.1742792129517s
+----------------------------------
+----------------------------------
+time : 2025-10-11 15:53:00
+task : quail
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+---finetune---
+communication cost : 13.338906288146973 MB
+gemma2b; result:0.454
+llama8b; result:0.418
+gemma27b; result:0.66
+qwen32b; result:0.412
+time : 2808.215935230255s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 13.453521728515625 MB
+llama8b; result:0.408
+gemma2b; result:0.452
+gemma27b; result:0.558
+qwen32b; result:0.4073333333333333
+time : 4082.8475415706635s
+[round : 2]
+---culculate loss---
+communication cost : 13.446983337402344 MB
+---finetune---
+llama8b; result:0.486
+gemma2b; result:0.48
+gemma27b; result:0.674
+qwen32b; result:0.4206666666666667
+time : 2924.8757557868958s
+[round : 3]
+---culculate loss---
+communication cost : 13.693763732910156 MB
+---finetune---
+llama8b; result:0.496
+gemma2b; result:0.534
+gemma27b; result:0.686
+qwen32b; result:0.412
+time : 2897.518718481064s
+[round : 4]
+---culculate loss---
+communication cost : 13.83213996887207 MB
+---finetune---
+llama8b; result:0.482
+gemma2b; result:0.528
+gemma27b; result:0.69
+qwen32b; result:0.41133333333333333
+time : 3349.3294026851654s
+----------------------------------
+----------------------------------
+time : 2025-10-11 20:27:48
+task : quail
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+---finetune---
+communication cost : 13.355602264404297 MB
+gemma2b; result:0.456
+llama8b; result:0.432
+gemma27b; result:0.636
+qwen32b; result:0.42533333333333334
+time : 2826.998579263687s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 13.43539810180664 MB
+llama8b; result:0.4
+gemma2b; result:0.446
+gemma27b; result:0.54
+qwen32b; result:0.4126666666666667
+time : 4052.8497359752655s
+[round : 2]
+---culculate loss---
+communication cost : 13.455434799194336 MB
+---finetune---
+llama8b; result:0.43
+gemma2b; result:0.508
+gemma27b; result:0.678
+qwen32b; result:0.4073333333333333
+time : 3050.47806930542s
+[round : 3]
+---culculate loss---
+communication cost : 13.755793571472168 MB
+---finetune---
+gemma2b; result:0.504
+llama8b; result:0.518
+gemma27b; result:0.704
+qwen32b; result:0.4066666666666667
+time : 3117.611768722534s
+[round : 4]
+---culculate loss---
+communication cost : 13.96491813659668 MB
+---finetune---
+gemma2b; result:0.514
+llama8b; result:0.532
+gemma27b; result:0.71
+qwen32b; result:0.4226666666666667
+time : 2997.7294485569s
+----------------------------------
+----------------------------------
+FedKD started
+time : 2025-10-12 11:45:57
+task : quail
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+client finetune start
+client finetune end
+base eval start
+gemma2b; result:0.454
+llama8b; result:0.43
+gemma27b; result:0.646
+qwen32b; result:0.4186666666666667
+base eval end
+cot generate start
+communication cost : 13.323680877685547 MB
+cot generate end
+communication cost : 11.679276466369629 MB
+server&client finetune start
+server&client finetune end
+sft eval start
+gemma2b; result:0.498
+llama8b; result:0.542
+gemma27b; result:0.696
+qwen32b; result:0.4013333333333333
+sft eval end
+total time : 1998.075698852539 s
+FedKD end
+----------------------------------
+----------------------------------
+FedMKT start
+time : 2025-10-12 12:54:49
+task : quail
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+client finetune start
+client finetune end
+client eval start
+gemma2b; result:0.452
+llama8b; result:0.426
+gemma27b; result:0.654
+client eval end
+client generate start
+client generate start
+server finetune start
+server finetune end
+server eval start
+qwen32b; result:0.424
+server eval end
+server generate start
+communication cost : 7.398919105529785 MB
+server generate end
+time : 2979.95961022377s
+[round : 1]
+client finetune start
+client finetune end
+client eval start
+gemma2b; result:0.464
+llama8b; result:0.384
+gemma27b; result:0.558
+client eval end
+client generate start
+client generate start
+server finetune start
+server finetune end
+server eval start
+qwen32b; result:0.41933333333333334
+server eval end
+server generate start
+communication cost : 7.4278764724731445 MB
+server generate end
+time : 2951.935537338257s
+[round : 2]
+client finetune start
+client finetune end
+client eval start
+gemma2b; result:0.452
+llama8b; result:0.34
+gemma27b; result:0.486
+client eval end
+FedMKT end
+----------------------------------
+----------------------------------
+WASP start
+time : 2025-10-12 14:59:48
+task : quail
+server : qwen32b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+finetune start
+finetune end
+eval start
+gemma2b; result:0.456
+llama8b; result:0.432
+gemma27b; result:0.642
+qwen32b; result:0.422
+eval end
+generate start
+communication cost : 7.868135452270508 MB
+generate end
+time : 2056.6090230941772 seconds
+[round : 1]
+finetune start
+finetune end
+eval start
+gemma2b; result:0.456
+llama8b; result:0.448
+gemma27b; result:0.668
+qwen32b; result:0.4266666666666667
+eval end
+generate start
+communication cost : 8.117341995239258 MB
+generate end
+time : 1739.9726717472076 seconds
+[round : 2]
+finetune start
+finetune end
+eval start
+gemma2b; result:0.476
+llama8b; result:0.52
+gemma27b; result:0.656
+qwen32b; result:0.41733333333333333
+eval end
+generate start
+communication cost : 8.294775009155273 MB
+generate end
+time : 1777.1395275592804 seconds
+WASP end
+----------------------------------
+----------------------------------
+time : 2025-10-13 09:44:51
+task : choice
+server : qwen8b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+---finetune---
+communication cost : 5.222701072692871 MB
+llama8b; result:0.342
+gemma2b; result:0.188
+gemma27b; result:0.372
+qwen8b; result:0.44466666666666665
+time : 2169.1342272758484s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 4.295476913452148 MB
+llama8b; result:0.434
+gemma2b; result:0.2
+gemma27b; result:0.466
+qwen8b; result:0.45466666666666666
+time : 3111.530758857727s
+[round : 2]
+---culculate loss---
+communication cost : 4.306550025939941 MB
+---finetune---
+llama8b; result:0.422
+gemma2b; result:0.198
+gemma27b; result:0.434
+qwen8b; result:0.44666666666666666
+time : 2083.6345658302307s
+[round : 3]
+---culculate loss---
+communication cost : 4.337115287780762 MB
+---finetune---
+gemma2b; result:0.198
+llama8b; result:0.342
+gemma27b; result:0.386
+qwen8b; result:0.4553333333333333
+time : 2548.3787846565247s
+[round : 4]
+---culculate loss---
+communication cost : 4.380036354064941 MB
+---finetune---
+gemma2b; result:0.224
+llama8b; result:0.348
+gemma27b; result:0.32
+qwen8b; result:0.438
+time : 2561.044848203659s
+----------------------------------
+----------------------------------
+time : 2025-10-13 14:17:28
+task : choice
+server : qwen72b
+client : gemma2b, gemma27b, llama8b, 
+[round : 0]
+---finetune---
+communication cost : 4.4355268478393555 MB
+llama8b; result:0.354
+gemma2b; result:0.188
+gemma27b; result:0.372
+qwen72b; result:0.488
+time : 3108.957456588745s
+[round : 1]
+---culculate loss---
+---finetune---
+communication cost : 4.185742378234863 MB
+llama8b; result:0.428
+gemma2b; result:0.186
+gemma27b; result:0.446
+qwen72b; result:0.492
+time : 4800.104796886444s
+[round : 2]
+---culculate loss---
+communication cost : 4.189788818359375 MB
+---finetune---
+llama8b; result:0.428
+gemma2b; result:0.194
+gemma27b; result:0.444
+qwen72b; result:0.49533333333333335
+time : 3557.411230325699s
+[round : 3]
+---culculate loss---
+communication cost : 4.179892539978027 MB
+---finetune---
+llama8b; result:0.422
+gemma2b; result:0.2
+gemma27b; result:0.41
+qwen72b; result:0.5006666666666667
+time : 3112.0746281147003s
+[round : 4]
+---culculate loss---
+communication cost : 4.183398246765137 MB
+---finetune---
+llama8b; result:0.41
+gemma2b; result:0.202
+gemma27b; result:0.372
+qwen72b; result:0.494
+time : 3618.679584503174s
+----------------------------------
+
+
+----------------------------------
+time : 2025-10-13 20:12:13
+task : choice
+server : qwen32b
+client : gemma2b, qwen32b, llama8b, 
+[round : 0]
+---finetune---
+time : 1677.247076511383s
+[round : 1]
+---culculate loss---
+---finetune---
+time : 870.3975057601929s
+[round : 2]
+---culculate loss---
+---finetune---
+time : 0.8833236694335938s
+[round : 3]
+---culculate loss---
+---finetune---
+time : 0.8830323219299316s
+[round : 4]
+---culculate loss---
+---finetune---
+time : 0.4891626834869385s
+----------------------------------
+----------------------------------
+time : 2025-10-13 20:57:52
+task : choice
+server : qwen32b
+client : gemma2b, qwen32b, llama8b, 
+[round : 0]
+---finetune---
+time : 1687.760854959488s
+[round : 1]
+---culculate loss---
+---finetune---
+time : 585.8003971576691s
+[round : 2]
+---culculate loss---
+---finetune---
+time : 0.9056789875030518s
+[round : 3]
+---culculate loss---
+---finetune---
+time : 1.6409389972686768s
+[round : 4]
+---culculate loss---
+---finetune---
+time : 0.8859961032867432s
+----------------------------------
